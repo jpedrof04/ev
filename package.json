@@ -1,0 +1,25 @@
+{
+  "name": "evin",
+  "version": "1.0.0",
+  "description": "evin - ASP.NET Core with Tailwind CSS",
+  "scripts": {
+    "dev": "concurrently \"npm run watch:css\" \"dotnet run\"",
+    "build:css": "postcss wwwroot/css/site.css -o wwwroot/css/site.min.css",
+    "watch:css": "postcss wwwroot/css/site.css -o wwwroot/css/site.min.css --watch",
+    "build": "npm run build:css && dotnet build",
+    "start": "dotnet run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "@tailwindcss/postcss": "^4.2.2",
+    "autoprefixer": "^10.4.27",
+    "concurrently": "^9.2.1",
+    "postcss": "^8.5.8",
+    "postcss-cli": "^11.0.1",
+    "tailwindcss": "^4.2.2"
+  }
+}
